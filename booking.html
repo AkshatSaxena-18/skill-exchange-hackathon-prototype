@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Skill Exchange - Book Session</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-title">Skill Exchange</h1>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="booking.html">Book Session</a></li>
+          <li><a href="rating.html">Rate Session</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h2>Book Skill Session</h2>
+      <form id="bookingForm" onsubmit="bookSession(event);">
+        <div class="form-group">
+          <input id="teacher" placeholder="Teacher Name" required />
+        </div>
+        <div class="form-group">
+          <input id="skill" placeholder="Skill" required />
+        </div>
+        <div class="form-group">
+          <input id="date" type="date" required />
+        </div>
+        <div class="form-group">
+          <input id="time" type="time" required />
+        </div>
+        <button type="submit">Book Session</button>
+      </form>
+    </div>
+
+    <script type="module" src="JS/booking.js"></script>
+  </body>
+</html>

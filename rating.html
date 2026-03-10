@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Skill Exchange - Rate Session</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-title">Skill Exchange</h1>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="booking.html">Book Session</a></li>
+          <li><a href="rating.html">Rate Session</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h2>Rate Session</h2>
+      <form id="ratingForm" onsubmit="submitRating(event);">
+        <div class="form-group">
+          <input id="rating" type="number" min="1" max="5" placeholder="Rating (1-5)" required />
+        </div>
+        <div class="form-group">
+          <textarea id="feedback" placeholder="Feedback" rows="4" required></textarea>
+        </div>
+        <button type="submit">Submit Rating</button>
+      </form>
+    </div>
+
+    <script type="module" src="JS/rating.js"></script>
+  </body>
+</html>

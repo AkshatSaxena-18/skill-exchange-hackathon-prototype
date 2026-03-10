@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Skill Exchange</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-title">Skill Exchange</h1>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="booking.html">Book Session</a></li>
+          <li><a href="rating.html">Rate Session</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h2>Skill Exchange Registration</h2>
+      <form id="registerForm" onsubmit="registerStudent(event);">
+        <div class="form-group">
+          <input id="name" placeholder="Name" required />
+        </div>
+        <div class="form-group">
+          <input id="email" placeholder="Email" type="email" required />
+        </div>
+        <div class="form-group">
+          <input id="teach" placeholder="Skill you can teach" required />
+        </div>
+        <div class="form-group">
+          <input id="learn" placeholder="Skill you want to learn" required />
+        </div>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <script type="module" src="JS/auth.js"></script>
+  </body>
+</html>
