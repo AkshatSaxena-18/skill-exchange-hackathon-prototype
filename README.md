@@ -21,7 +21,7 @@ A web-based platform for exchanging skills, built as a prototype for hackathon p
 1. Clone the repository:
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/AkshatSaxena-18/skill-exchange-hackathon-prototype.git
    cd skill-exchange-hackathon-prototype
    ```
 
